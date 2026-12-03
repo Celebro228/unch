@@ -1,0 +1,8 @@
+[package]
+name = "unch"
+version = "0.1.0"
+edition = "2024"
+description = "Tiny TUI application launcher for Linux"
+
+[dependencies]
+freedesktop-desktop-entry = "0.8.4"
